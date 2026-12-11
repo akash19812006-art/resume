@@ -1,0 +1,39 @@
+{
+  "candidate_name": "Akash R",
+  "job_title": "MERN Stack Intern",
+  "education": [
+    {
+      "institution": "Kathir College of Engineering",
+      "degree": "B.Tech - Artificial Intelligence and Data Science",
+      "cgpa": 8.0,
+      "expected_graduation": 2028
+    }
+  ],
+  "technical_skills": {
+    "programming_languages": [
+      "Python",
+      "Java",
+      "C",
+      "C++"
+    ],
+    "web_development": [
+      "CSS",
+      "React.js"
+    ],
+    "areas_of_interest": [
+      "Artificial Intelligence",
+      "Data Science",
+      "Web Development"
+    ]
+  },
+  "projects": [
+    {
+      "project_name": "Intra-Social (Social7)",
+      "description": "Social-platform project with a Python backend and application modules."
+    },
+    {
+      "project_name": "Chatbot",
+      "description": "Chatbot project integrating the Gemini API."
+    }
+  ]
+}
